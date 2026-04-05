@@ -1,0 +1,81 @@
+Privacy Policy for Yo Catalog
+Last Updated: April 5, 2026
+Introduction
+At Yo Catalog App, we are committed to protecting your privacy and the confidentiality of your data. This policy explains how we collect, use, and share your personal information when you use the Yo Catalog mobile application ("App"). By using our services, you agree to the terms outlined in this policy.
+1. Data We Collect
+We collect different types of information to help us provide our services more effectively:
+
+Contact Information: Name, phone number, email address.
+Account Information: Email address and encrypted credentials used for sign-in, including via Google and Facebook authentication.
+Message & Catalog Content: Images, videos, voice recordings, and text content that you create and share through the App.
+Location Information: Approximate or precise location used for pricing and delivery area features.
+Device Information: Device type, operating system version, and unique device identifiers for security and notification purposes.
+Usage Data: Anonymized data about how you interact with the App to improve performance.
+
+2. How We Use Your Data
+We use your data to:
+
+Create and manage your account for secure sign-in.
+Allow you to create, edit, and send catalog messages containing images, videos, voice recordings, and text.
+Determine applicable pricing and delivery zones based on your location.
+Send push notifications and in-app messages via Firebase Cloud Messaging.
+Authenticate your identity using biometric features (fingerprint/face) when enabled by you.
+Comply with legal and regulatory requirements.
+
+3. Data Sharing
+We may share your data with:
+
+Service providers for technical support, cloud hosting, and infrastructure.
+Authentication providers (Google, Facebook, Apple) when you choose to sign in through those services.
+Push notification services (Firebase) to deliver messages to your device.
+Legal authorities when required by law.
+
+🔒 We confirm that we do not sell your data to any third party for marketing purposes.
+4. Permissions Used by the App
+To provide its core features, the App requests the following device permissions:
+
+Camera: To capture photos and record videos for catalog messages.
+Microphone: To record voice messages.
+Storage / Media Access: To upload images, videos, and audio files from your device.
+Contacts: To allow you to select recipients from your contact list.
+Location: To determine pricing zones and delivery areas.
+Biometric / Fingerprint: To enable secure local authentication when you opt in.
+Notifications: To receive real-time messages and updates.
+Internet & Network State: Required for all App functionality.
+
+5. Data Security and Protection
+We apply security standards to protect your data, including:
+
+All API communications use HTTPS to secure data in transit.
+Authentication tokens are stored securely using Flutter Secure Storage on your device.
+Biometric authentication is handled entirely on-device and no biometric data is transmitted to our servers.
+Access to personal data on our servers is restricted to authorized personnel only.
+
+6. Your Rights
+You have the right to:
+
+Request a copy of the data we hold about you.
+Modify or delete your account and associated data.
+Object to the use of your data for marketing purposes.
+Withdraw permission grants at any time through your device settings.
+
+7. Account Deletion
+You can request deletion of your account at any time by contacting us. Upon deletion, all personal data on our servers (including name, email, phone number, and message history) will be permanently removed.
+8. Third-Party Services
+The App integrates the following third-party services which have their own privacy policies:
+
+Google Sign-In
+Facebook Login
+Apple Sign-In
+Firebase (Google) — Cloud Messaging & Analytics
+Pusher — Real-time messaging
+
+9. Changes to This Policy
+We may update this Privacy Policy from time to time. You will be notified in the event of any significant changes via the App or by email.
+10. Contact Us
+
+App Name: Yo Catalog
+Email: info@catalog-eg.shop
+Website: https://out-put.online/yo-catalog/
+Address: New Cairo – Office 208 – Plus Mall, South Investors Area, Fifth Settlement
+Phone / WhatsApp: 01557496867
